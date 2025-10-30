@@ -1,0 +1,42 @@
+[package]
+name = "rust-slides"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "11-classic-fizz-buzz"
+path = "src/11-classic-fizz-buzz.rs"
+
+[[bin]]
+name = "12-rusty-fizz-buzz"
+path = "src/12-rusty-fizz-buzz.rs"
+
+[[bin]]
+name = "13-no-concept-of-null"
+path = "src/13-no-concept-of-null.rs"
+
+[[bin]]
+name = "14-errors-are-values"
+path = "src/14-errors-are-values.rs"
+
+[[bin]]
+name = "21-ownership"
+path = "src/21-ownership.rs"
+
+[[bin]]
+name = "22-borrowing"
+path = "src/22-borrowing.rs"
+
+[[bin]]
+name = "23-mutability"
+path = "src/23-mutability.rs"
+
+[[bin]]
+name = "24-explicit-heap"
+path = "src/24-explicit-heap.rs"
+
+[[bin]]
+name = "31-concurrency"
+path = "src/31-concurrency.rs"
+
+[dependencies]
